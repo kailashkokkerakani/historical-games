@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Mauryan Ashoka Lion Capital of Sarnath">
+  <defs>
+    <!-- Museum Gallery Spotlight Backdrop -->
+    <radialGradient id="galleryBg" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#3A2A1D" />
+      <stop offset="48%" stop-color="#221915" />
+      <stop offset="100%" stop-color="#110E12" />
+    </radialGradient>
+    <radialGradient id="goldHalo" cx="50%" cy="36%" r="36%">
+      <stop offset="0%" stop-color="#F6CE78" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#D99B26" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#D99B26" stop-opacity="0" />
+    </radialGradient>
+    <!-- Mauryan Polished Chunar Sandstone Gradients -->
+    <linearGradient id="sandstoneMain" x1="20%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#F7DFB0" />
+      <stop offset="32%" stop-color="#DFB473" />
+      <stop offset="68%" stop-color="#B98444" />
+      <stop offset="100%" stop-color="#7D5324" />
+    </linearGradient>
+    <linearGradient id="sandstoneHighlight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2D2" />
+      <stop offset="50%" stop-color="#E5BE82" />
+      <stop offset="100%" stop-color="#9E6E35" />
+    </linearGradient>
+    <linearGradient id="sandstoneDeep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7B5124" />
+      <stop offset="45%" stop-color="#C99655" />
+      <stop offset="100%" stop-color="#6B441C" />
+    </linearGradient>
+    <linearGradient id="plinthGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A3626" />
+      <stop offset="35%" stop-color="#2B1F17" />
+      <stop offset="100%" stop-color="#140F0D" />
+    </linearGradient>
+    <radialGradient id="chakraGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE6A3" />
+      <stop offset="65%" stop-color="#C98D38" />
+      <stop offset="100%" stop-color="#7B4E1A" />
+    </radialGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000000" flood-opacity="0.55" />
+    </filter>
+  </defs>
+
+  <!-- Warm Museum Gallery Backdrop -->
+  <rect width="800" height="800" fill="url(#galleryBg)" />
+  <rect width="800" height="800" fill="url(#goldHalo)" />
+
+  <!-- Subtle Temple Arch & Mandala Halo Behind Sculpture -->
+  <g opacity="0.16" stroke="#F0C872" fill="none">
+    <circle cx="400" cy="340" r="245" stroke-width="1.5" stroke-dasharray="6 10" />
+    <circle cx="400" cy="340" r="210" stroke-width="1" />
+    <path d="M140 760 L140 280 Q140 90 400 72 Q660 90 660 280 L660 760" stroke-width="2" />
+    <path d="M168 760 L168 292 Q168 122 400 106 Q632 122 632 292 L632 760" stroke-width="1" />
+  </g>
+
+  <!-- Museum Plinth Base -->
+  <path d="M155 688 L645 688 L695 800 L105 800 Z" fill="url(#plinthGrad)" />
+  <rect x="190" y="662" width="420" height="30" rx="6" fill="#5A422E" stroke="#C89A56" stroke-opacity="0.35" stroke-width="1.5" />
+  <ellipse cx="400" cy="662" rx="185" ry="18" fill="#1C1410" opacity="0.7" />
+
+  <!-- Main Sculpted Mauryan Lion Capital -->
+  <g filter="url(#softShadow)">
+    <!-- Inverted Bell-Shaped Mauryan Lotus Base -->
+    <g>
+      <path d="M250 650 Q268 575 316 542 L484 542 Q532 575 550 650 Q475 668 400 668 Q325 668 250 650 Z" fill="url(#sandstoneDeep)" />
+      <!-- Sculpted Lotus Petals -->
+      <path d="M266 648 Q284 584 316 550 Q312 608 298 654 Z" fill="url(#sandstoneMain)" stroke="#6B441C" stroke-width="1.4" />
+      <path d="M300 656 Q315 586 344 548 Q346 610 338 661 Z" fill="url(#sandstoneHighlight)" stroke="#6B441C" stroke-width="1.4" />
+      <path d="M340 661 Q354 586 376 547 Q382 612 379 664 Z" fill="url(#sandstoneMain)" stroke="#6B441C" stroke-width="1.4" />
+      <path d="M380 664 Q392 586 400 546 Q408 586 420 664 Z" fill="url(#sandstoneHighlight)" stroke="#6B441C" stroke-width="1.4" />
+      <path d="M421 664 Q418 612 424 547 Q446 586 460 661 Z" fill="url(#sandstoneMain)" stroke="#6B441C" stroke-width="1.4" />
+      <path d="M462 661 Q454 610 456 548 Q485 586 500 656 Z" fill="url(#sandstoneHighlight)" stroke="#6B441C" stroke-width="1.4" />
+      <path d="M502 654 Q488 608 484 550 Q516 584 534 648 Z" fill="url(#sandstoneMain)" stroke="#6B441C" stroke-width="1.4" />
+      <!-- Cable-twist Neck Molding -->
+      <rect x="296" y="528" width="208" height="20" rx="10" fill="url(#sandstoneHighlight)" stroke="#754A1D" stroke-width="1.5" />
+    </g>
+
+    <!-- Cylindrical Abacus with Dharma Chakra -->
+    <g>
+      <rect x="258" y="426" width="284" height="104" rx="14" fill="url(#sandstoneMain)" stroke="#754A1D" stroke-width="2" />
+      <rect x="250" y="420" width="300" height="14" rx="7" fill="url(#sandstoneHighlight)" stroke="#754A1D" stroke-width="1.5" />
+      <rect x="252" y="518" width="296" height="14" rx="7" fill="url(#sandstoneDeep)" stroke="#754A1D" stroke-width="1.5" />
+
+      <!-- Carved Flanking Relief Motifs (Bull left, Galloping Horse right) -->
+      <g fill="#8A5B27" opacity="0.82">
+        <!-- Stylized Mauryan Bull Relief Left -->
+        <ellipse cx="308" cy="482" rx="26" ry="15" />
+        <circle cx="287" cy="472" r="10" />
+        <path d="M279 464 Q273 455 282 456" fill="none" stroke="#6E4418" stroke-width="3" stroke-linecap="round" />
+        <rect x="291" y="492" width="6" height="16" rx="2" />
+        <rect x="303" y="493" width="6" height="15" rx="2" />
+        <rect x="319" y="492" width="6" height="16" rx="2" />
+        <!-- Stylized Mauryan Horse Relief Right -->
+        <ellipse cx="492" cy="481" rx="25" ry="13" />
+        <path d="M510 475 L522 460 L530 466 L520 480 Z" />
+        <rect x="475" y="491" width="5" height="17" rx="2" transform="rotate(14 475 491)" />
+        <rect x="490" y="491" width="5" height="16" rx="2" />
+        <rect x="506" y="491" width="5" height="17" rx="2" transform="rotate(-14 506 491)" />
+      </g>
+
+      <!-- Central 24-Spoked Ashoka Dharma Chakra -->
+      <g transform="translate(400, 476)">
+        <circle r="40" fill="url(#chakraGlow)" stroke="#683F16" stroke-width="3" />
+        <circle r="33" fill="none" stroke="#5A3411" stroke-width="2" />
+        <circle r="9" fill="#FFF0C8" stroke="#683F16" stroke-width="2.5" />
+        <!-- 24 Spokes -->
+        <g stroke="#5A3411" stroke-width="2" stroke-linecap="round">
+          <line x1="0" y1="-33" x2="0" y2="33" />
+          <line x1="-33" y1="0" x2="33" y2="0" />
+          <line x1="-23.3" y1="-23.3" x2="23.3" y2="23.3" />
+          <line x1="-23.3" y1="23.3" x2="23.3" y2="-23.3" />
+          <line x1="-12.6" y1="-30.5" x2="12.6" y2="30.5" />
+          <line x1="-30.5" y1="-12.6" x2="30.5" y2="12.6" />
+          <line x1="-30.5" y1="12.6" x2="30.5" y2="-12.6" />
+          <line x1="-12.6" y1="30.5" x2="12.6" y2="-30.5" />
+          <line x1="-6.4" y1="-32.4" x2="6.4" y2="32.4" />
+          <line x1="-32.4" y1="-6.4" x2="32.4" y2="6.4" />
+          <line x1="-32.4" y1="6.4" x2="32.4" y2="-6.4" />
+          <line x1="-6.4" y1="32.4" x2="6.4" y2="-32.4" />
+        </g>
+        <circle r="4.5" fill="#683F16" />
+      </g>
+    </g>
+
+    <!-- Three Visible Majestic Back-to-Back Asiatic Lions (representing the four cardinal directions) -->
+    <!-- Left Profile Lion -->
+    <g>
+      <path d="M262 420 L262 298 Q254 242 282 208 Q304 186 336 202 L348 258 L342 420 Z" fill="url(#sandstoneDeep)" stroke="#683F16" stroke-width="2" />
+      <!-- Sculpted Mane Locks Left -->
+      <path d="M276 236 Q298 228 312 246 Q296 264 318 282 Q294 300 316 322 Q294 338 308 358" fill="none" stroke="#6B4318" stroke-width="4" stroke-linecap="round" />
+      <!-- Left Lion Head Profile -->
+      <path d="M278 212 Q256 206 246 220 Q238 234 250 248 L244 258 Q252 270 272 268 L296 256 Z" fill="url(#sandstoneMain)" stroke="#683F16" stroke-width="2" />
+      <circle cx="268" cy="227" r="4.5" fill="#4E2D0E" />
+      <!-- Left Foreleg & Paw -->
+      <path d="M268 356 L264 420 L294 420 L294 360 Z" fill="url(#sandstoneHighlight)" stroke="#683F16" stroke-width="1.8" />
+    </g>
+
+    <!-- Right Profile Lion -->
+    <g>
+      <path d="M538 420 L538 298 Q546 242 518 208 Q496 186 464 202 L452 258 L458 420 Z" fill="url(#sandstoneDeep)" stroke="#683F16" stroke-width="2" />
+      <!-- Sculpted Mane Locks Right -->
+      <path d="M524 236 Q502 228 488 246 Q504 264 482 282 Q506 300 484 322 Q506 338 492 358" fill="none" stroke="#6B4318" stroke-width="4" stroke-linecap="round" />
+      <!-- Right Lion Head Profile -->
+      <path d="M522 212 Q544 206 554 220 Q562 234 550 248 L556 258 Q548 270 528 268 L504 256 Z" fill="url(#sandstoneMain)" stroke="#683F16" stroke-width="2" />
+      <circle cx="532" cy="227" r="4.5" fill="#4E2D0E" />
+      <!-- Right Foreleg & Paw -->
+      <path d="M532 356 L536 420 L506 420 L506 360 Z" fill="url(#sandstoneHighlight)" stroke="#683F16" stroke-width="1.8" />
+    </g>
+
+    <!-- Center Front-Facing Royal Asiatic Lion -->
+    <g>
+      <!-- Broad Sculpted Chest & Pillars of Legs -->
+      <path d="M332 420 L338 286 Q344 234 400 226 Q456 234 462 286 L468 420 Z" fill="url(#sandstoneMain)" stroke="#683F16" stroke-width="2.2" />
+      <!-- Majestic Flame-Carved Mane Crown -->
+      <path d="M324 250 Q320 184 358 156 Q400 132 442 156 Q480 184 476 250 Q474 304 446 334 Q400 358 354 334 Q326 304 324 250 Z" fill="url(#sandstoneHighlight)" stroke="#6B4318" stroke-width="2.2" />
+      <!-- Layered Carved Mane Ridges -->
+      <path d="M342 204 Q370 176 400 174 Q430 176 458 204" fill="none" stroke="#8C5B24" stroke-width="3.5" stroke-linecap="round" />
+      <path d="M338 258 Q356 296 400 308 Q444 296 462 258" fill="none" stroke="#8C5B24" stroke-width="3.5" stroke-linecap="round" />
+      <path d="M348 310 Q400 340 452 310" fill="none" stroke="#8C5B24" stroke-width="3" stroke-linecap="round" />
+
+      <!-- Sculpted Lion Face -->
+      <path d="M356 208 Q366 184 400 184 Q434 184 444 208 Q448 242 430 268 Q416 284 400 284 Q384 284 370 268 Q352 242 356 208 Z" fill="url(#sandstoneMain)" stroke="#6E4418" stroke-width="2" />
+      <!-- Regal Ears -->
+      <circle cx="358" cy="194" r="14" fill="url(#sandstoneHighlight)" stroke="#6E4418" stroke-width="2" />
+      <circle cx="442" cy="194" r="14" fill="url(#sandstoneHighlight)" stroke="#6E4418" stroke-width="2" />
+      <!-- Brow, Eyes, Nose & Roaring Muzzle -->
+      <path d="M368 216 Q382 208 394 218" fill="none" stroke="#5A3411" stroke-width="3.5" stroke-linecap="round" />
+      <path d="M432 216 Q418 208 406 218" fill="none" stroke="#5A3411" stroke-width="3.5" stroke-linecap="round" />
+      <ellipse cx="381" cy="224" rx="7" ry="5" fill="#4E2D0E" />
+      <ellipse cx="419" cy="224" rx="7" ry="5" fill="#4E2D0E" />
+      <circle cx="383" cy="223" r="1.8" fill="#FFF0C8" />
+      <circle cx="421" cy="223" r="1.8" fill="#FFF0C8" />
+      <!-- Sculpted Nose & Whiskers -->
+      <path d="M390 242 L410 242 L400 253 Z" fill="#5A3411" />
+      <path d="M376 254 Q388 264 400 255 Q412 264 424 254" fill="none" stroke="#5A3411" stroke-width="2.8" stroke-linecap="round" />
+      <path d="M385 266 Q400 278 415 266" fill="#4A280C" stroke="#5A3411" stroke-width="2" />
+
+      <!-- Powerful Front Paws -->
+      <path d="M350 338 L348 420 L386 420 L386 346 Z" fill="url(#sandstoneHighlight)" stroke="#6E4418" stroke-width="2" />
+      <path d="M450 338 L452 420 L414 420 L414 346 Z" fill="url(#sandstoneHighlight)" stroke="#6E4418" stroke-width="2" />
+      <path d="M348 410 Q367 402 386 410" fill="none" stroke="#6E4418" stroke-width="2" />
+      <path d="M414 410 Q433 402 452 410" fill="none" stroke="#6E4418" stroke-width="2" />
+    </g>
+
+    <!-- Mauryan Glass-Like Specular Sheen -->
+    <ellipse cx="388" cy="198" rx="18" ry="8" fill="#FFF8E2" opacity="0.35" />
+    <ellipse cx="366" cy="368" rx="7" ry="26" fill="#FFF8E2" opacity="0.22" />
+    <ellipse cx="434" cy="368" rx="7" ry="26" fill="#FFF8E2" opacity="0.22" />
+  </g>
+
+  <!-- Subtle Gold Corner Filigree Framing -->
+  <g stroke="#E5B95F" stroke-opacity="0.32" fill="none" stroke-width="1.5">
+    <rect x="24" y="24" width="752" height="752" rx="18" />
+    <rect x="34" y="34" width="732" height="732" rx="12" stroke-opacity="0.18" />
+  </g>
+</svg>
