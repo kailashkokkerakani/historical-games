@@ -1,7 +1,7 @@
 import logging
 from sqlalchemy import create_engine, text, inspect
 from sqlalchemy.orm import declarative_base, sessionmaker
-from server.config import settings
+from config import settings
 
 logger = logging.getLogger("server.database")
 logging.basicConfig(level=logging.INFO)

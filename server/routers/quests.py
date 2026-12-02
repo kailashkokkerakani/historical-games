@@ -3,9 +3,9 @@ from typing import List, Optional
 from fastapi import APIRouter, Depends, HTTPException, Query, status
 from sqlalchemy.orm import Session
 
-from server.database import get_db
-from server.models import Quest, Realm, Artifact, Explorer, ExplorerProgress
-from server.schemas import (
+from database import get_db
+from models import Quest, Realm, Artifact, Explorer, ExplorerProgress
+from schemas import (
     QuestCreate,
     QuestUpdate,
     QuestResponse,

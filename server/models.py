@@ -12,7 +12,7 @@ from sqlalchemy import (
     func
 )
 from sqlalchemy.orm import relationship
-from server.database import Base
+from database import Base
 
 
 class Explorer(Base):

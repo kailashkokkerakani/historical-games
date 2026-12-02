@@ -2,8 +2,8 @@ import sys
 import logging
 from datetime import datetime, timezone
 from sqlalchemy.orm import Session
-from server.database import SessionLocal, init_db, ACTIVE_DB_URL
-from server.models import Explorer, Realm, Quest, Artifact, ExplorerProgress
+from database import SessionLocal, init_db, ACTIVE_DB_URL
+from models import Explorer, Realm, Quest, Artifact, ExplorerProgress
 
 logger = logging.getLogger("server.seed")
 logging.basicConfig(level=logging.INFO)

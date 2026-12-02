@@ -5,9 +5,9 @@ from pydantic import BaseModel
 from sqlalchemy.orm import Session
 from sqlalchemy import or_, func
 
-from server.database import get_db
-from server.models import Explorer, ExplorerProgress, Quest, Artifact
-from server.schemas import (
+from database import get_db
+from models import Explorer, ExplorerProgress, Quest, Artifact
+from schemas import (
     ExplorerCreate,
     ExplorerUpdate,
     ExplorerResponse,

@@ -3,9 +3,9 @@ from fastapi import APIRouter, Depends, HTTPException, Query, status
 from sqlalchemy.orm import Session
 from sqlalchemy import func
 
-from server.database import get_db
-from server.models import Realm, Quest
-from server.schemas import (
+from database import get_db
+from models import Realm, Quest
+from schemas import (
     RealmCreate,
     RealmUpdate,
     RealmResponse,

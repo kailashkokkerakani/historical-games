@@ -14,8 +14,12 @@ class Settings:
     VERSION: str = "1.0.0"
     API_V1_PREFIX: str = "/api"
     
-    # Database Settings
-    SQLITE_DB_PATH: Path = Path(__file__).resolve().parent.parent / "student_innovation.db"
+    # Database Settings — use writable /tmp on Vercel serverless unless DATABASE_URL is configured
+    SQLITE_DB_PATH: Path = (
+        Path("/tmp/student_innovation.db")
+        if os.getenv("VERCEL")
+        else Path(__file__).resolve().parent.parent / "student_innovation.db"
+    )
     SQLITE_URL: str = f"sqlite:///{SQLITE_DB_PATH.as_posix()}"
     
     # Environment provided database URL (e.g. PostgreSQL)

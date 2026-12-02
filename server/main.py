@@ -5,12 +5,19 @@ from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy.orm import Session
 from sqlalchemy import text
 
-from server.config import settings
-from server.database import init_db, SessionLocal, get_db, ACTIVE_DB_URL
-from server.seed import seed_database
-from server.models import Explorer, Realm, Quest, Artifact, ExplorerProgress
-from server.schemas import HealthCheckResponse
-from server.routers import (
+import sys
+from pathlib import Path
+
+_server_dir = str(Path(__file__).resolve().parent)
+if _server_dir not in sys.path:
+    sys.path.insert(0, _server_dir)
+
+from config import settings
+from database import init_db, SessionLocal, get_db, ACTIVE_DB_URL
+from seed import seed_database
+from models import Explorer, Realm, Quest, Artifact, ExplorerProgress
+from schemas import HealthCheckResponse
+from routers import (
     explorers,
     realms,
     quests,
